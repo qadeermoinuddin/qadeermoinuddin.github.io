@@ -426,3 +426,5 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Emoji fallback for skills without a devicon */
 .marquee-track i.emoji-icon { font-style: normal; line-height: 1; }
 .cert-badge { font-size: .82rem; }
+.cert-badge.logo { background: #fff; padding: 0; border: 1px solid var(--border); }
+.cert-badge.logo svg { width: 30px; height: 30px; }

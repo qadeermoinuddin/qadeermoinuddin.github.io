@@ -99,7 +99,7 @@
     const msg = form.message.value.trim();
     const subject = encodeURIComponent("Hello from your website");
     const body = encodeURIComponent(`${msg}\n\n— ${from}`);
-    window.location.href = `mailto:qm167031@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:qadeermohammed776@gmail.com?subject=${subject}&body=${body}`;
     document.getElementById("formNote").textContent = "Opening your email app…";
   });
 
